@@ -2,7 +2,7 @@
 
 这个目录把 `atrium-tools` 包装成 hermes agent 可以调用的薄工具层。PPTX 的真实生成逻辑仍然由 `plugins/nodejs/bundle/atrium-tools` 提供，hermes tool 只负责接收 JSON、调用 CLI、解析结果并返回结构化输出。
 
-插件清单在 `plugin.json`，其中声明了 `generate_pptx` tool 和 `pptx` skill 的入口。
+Hermes 插件清单在 `plugin.yaml`，入口在 `__init__.py`，其中会注册 `generate_pptx` tool 和 `pptx` skill。
 
 ## 准备工具
 

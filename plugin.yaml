@@ -1,0 +1,5 @@
+name: atrium-tools
+version: "0.1.0"
+description: "把 Atrium Tools 包装成 Hermes Agent 可调用的 PPTX 生成工具。"
+provides_tools:
+  - generate_pptx
